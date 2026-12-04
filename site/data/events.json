@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:49:57.725Z",
-  "lastSuccessAt": "2026-12-03T09:49:57.725Z",
+  "generatedAt": "2026-12-04T16:39:35.569Z",
+  "lastSuccessAt": "2026-12-04T16:39:35.569Z",
   "window": {
-    "start": "2026-11-28",
-    "end": "2026-12-18"
+    "start": "2026-11-30",
+    "end": "2026-12-20"
   },
   "source": {
     "url": "https://www.career.zju.edu.cn/",
     "label": "浙江大学就业信息网"
   },
   "sync": {
-    "status": "ok",
+    "status": "partial",
     "fetchedCount": 77,
-    "detailFailures": 0
+    "detailFailures": 1
   },
   "events": [
     {
@@ -40,7 +40,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-25T18:26:18.155Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new"
       ]
@@ -69,7 +69,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-27T17:50:43.967Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new",
         "time",
@@ -105,7 +105,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-30T20:50:05.054Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new"
       ]
@@ -134,7 +134,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-27T17:50:43.967Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new",
         "time",
@@ -170,7 +170,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-26T18:08:04.239Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new",
         "venue"
@@ -202,10 +202,10 @@
       "jobs": [],
       "participants": [],
       "description": "影拓传感 Inntorque -2027届校园招聘会\n\n时间：2026年12月8日 14:00\n\n地点：玉泉校区-永谦学生活动中心B108\n\n一、关于我们\n\n深圳市影拓传感科技有限公司成立于2026年，位于深圳市南山区，是一家以自研扭矩传感器为技术底座的机器人核心部件公司。\n\n我们做两件事：消费级外骨骼机器人，以及类人感知机械臂；同时把自研的磁感应式扭矩传感器作为独立产品对外供货，服务人形机器人、协作机械臂与工业助力场景。\n\n二、招聘对象\n\n2027届本科、硕士、博士毕业生\n\n三、工作地点\n\n广东省深圳市南山区烯创科技大厦A座\n\n四、招聘岗位\n\n1. 嵌入式软件工程师（电机与关节控制方向）\n\n2. 运动控制软件工程师（机器人与外骨骼方向）\n\n3. 硬件工程师\n\n4. 机械工程师\n\n我们期待您：\n\n· 拥有机械工程或相关教育背景（电气、自动化、电子信息、计算机、机械工程、机械电子、机器人工程、测控、光电、软件工程等）\n\n· 具备有效沟通和展示成果的能力；\n\n· 具备快速学习能力；\n\n· 良好的团队合作能力；\n\n五、薪酬福利\n\n年度调薪机制；\n\n五险一金，深圳一档社保； 餐补、年度体检、节日与生日福利；\n\n工作时间：早9晚6，双休；\n\n六、培养与成长\n\n技术序列：工程师 → 高级工程师 → 专家/主任工程师 → 首席工程师/技术总监\n\n管理序列：组长/主管 → 经理 → 高级经理 → 总监 → VP/CXO\n\n七、招聘流程\n\n简历投递 → 简历筛选 →技术面试→ 综合面试 → offer发放 → 入职签约\n\n八、简历投递\n\n邮箱投递：、\n\n邮件主题：应聘岗位+姓名+学校+专业\n\n附件：简历、项目/作品说明（有作品集可一并附上）\n\n宣讲会现场投递简历",
-      "detailStatus": "ok",
+      "detailStatus": "stale",
       "availability": "listed",
       "firstSeenAt": "2026-11-23T19:51:44.282Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new"
       ]
@@ -234,7 +234,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-30T20:50:05.054Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new",
         "venue"
@@ -269,7 +269,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-24T19:20:39.112Z",
-      "lastSeenAt": "2026-12-03T09:49:57.725Z",
+      "lastSeenAt": "2026-12-04T16:39:35.569Z",
       "changes": [
         "new",
         "venue"

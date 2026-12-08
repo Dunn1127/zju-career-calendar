@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T21:25:46.112Z",
-  "lastSuccessAt": "2026-12-07T21:25:46.112Z",
+  "generatedAt": "2026-12-08T20:01:30.784Z",
+  "lastSuccessAt": "2026-12-08T20:01:30.784Z",
   "window": {
-    "start": "2026-12-03",
-    "end": "2026-12-23"
+    "start": "2026-12-04",
+    "end": "2026-12-24"
   },
   "source": {
     "url": "https://www.career.zju.edu.cn/",
@@ -16,41 +16,6 @@
     "detailFailures": 0
   },
   "events": [
-    {
-      "id": "talk:xjh:9dbb873b8f66f56165623daaa562ee26",
-      "kind": "talk",
-      "title": "【Beyond LLM】红杉科创沙龙",
-      "company": "北京红杉顾问咨询有限公司",
-      "startAt": null,
-      "endAt": null,
-      "date": "2026-12-03",
-      "venue": "紫金港校区尧坤楼215报告厅",
-      "campus": "紫金港校区",
-      "building": "紫金港校区尧坤楼215",
-      "sourceUrl": "https://www.career.zju.edu.cn/jyxt/sczp/xjhgl/ckXjhgwXq.zf?xjhbh=9dbb873b8f66f56165623daaa562ee26",
-      "companyInfo": {
-        "nature": "",
-        "scale": "",
-        "website": "",
-        "introduction": ""
-      },
-      "jobs": [],
-      "participants": [],
-      "description": "",
-      "detailStatus": "ok",
-      "availability": "listed",
-      "firstSeenAt": "2026-11-26T18:08:04.239Z",
-      "lastSeenAt": "2026-12-07T21:25:46.112Z",
-      "changes": [
-        "new",
-        "venue"
-      ],
-      "previous": {
-        "startAt": null,
-        "endAt": null,
-        "venue": ""
-      }
-    },
     {
       "id": "talk:xjh:8826bc802d8a07350c0c1d3781177dd6",
       "kind": "talk",
@@ -75,7 +40,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-23T19:51:44.282Z",
-      "lastSeenAt": "2026-12-07T21:25:46.112Z",
+      "lastSeenAt": "2026-12-08T20:01:30.784Z",
       "changes": [
         "new"
       ]
@@ -104,7 +69,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-30T20:50:05.054Z",
-      "lastSeenAt": "2026-12-07T21:25:46.112Z",
+      "lastSeenAt": "2026-12-08T20:01:30.784Z",
       "changes": [
         "new",
         "venue"
@@ -139,7 +104,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-24T19:20:39.112Z",
-      "lastSeenAt": "2026-12-07T21:25:46.112Z",
+      "lastSeenAt": "2026-12-08T20:01:30.784Z",
       "changes": [
         "new",
         "venue"
@@ -174,7 +139,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-06T16:49:25.045Z",
-      "lastSeenAt": "2026-12-07T21:25:46.112Z",
+      "lastSeenAt": "2026-12-08T20:01:30.784Z",
       "changes": [
         "new"
       ]
@@ -203,7 +168,36 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-07T21:25:46.112Z",
-      "lastSeenAt": "2026-12-07T21:25:46.112Z",
+      "lastSeenAt": "2026-12-08T20:01:30.784Z",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "talk:xjh:9fb1e717992b2a9e9bc12677738b4941",
+      "kind": "talk",
+      "title": "杭州钧富投资2026年校招宣讲会",
+      "company": "杭州钧富投资管理合伙企业（有限合伙）",
+      "startAt": null,
+      "endAt": null,
+      "date": "2026-12-24",
+      "venue": "紫金港校区尧坤楼215报告厅",
+      "campus": "紫金港校区",
+      "building": "紫金港校区尧坤楼215",
+      "sourceUrl": "https://www.career.zju.edu.cn/jyxt/sczp/xjhgl/ckXjhgwXq.zf?xjhbh=9fb1e717992b2a9e9bc12677738b4941",
+      "companyInfo": {
+        "nature": "",
+        "scale": "",
+        "website": "",
+        "introduction": ""
+      },
+      "jobs": [],
+      "participants": [],
+      "description": "一、公司简介\n\n杭州钧富投资管理合伙企业（有限合伙），是中国证券投资基金业协会备案私募证券投资基金管理人、协会会员单位，2018年创立，办公地点为浙江大学紫金港校区正门口中节能西溪首座，核心团队来自券商资管、公募、银行、海外对冲基金等机构，平均从业十年以上，创始人叶志钧先生为浙江大学经济学硕士，与浙大渊源深厚。\n\n公司深耕全球多资产配置，主打超级全天候系列、海外指数增强、CTA、红利、套利等多策略，横跨国内/海外权益、债券、商品、贵金属、汇率等大类资产，以风险平价为核心框架，追求穿越周期、可持续的长期收益，服务国企、上市公司、机构资金及高净值客户。\n\n公司坚持稳健、理性、长期主义的投资文化，重视青年人才培养，欢迎求是创新的浙大学子加入，一起深耕大类资产投资。\n\n二、招聘对象\n\n浙江大学2026届应届本科、硕士、博士毕业生；同时开放长期实习岗，在读本科生、研究生均可投递，优秀实习生享有校招直通offer资格。\n\n专业偏好：数学、物理、计算机、统计、金融、财会等，不唯专业，看重逻辑、自驱力与学习能力。",
+      "detailStatus": "ok",
+      "availability": "listed",
+      "firstSeenAt": "2026-12-08T20:01:30.784Z",
+      "lastSeenAt": "2026-12-08T20:01:30.784Z",
       "changes": [
         "new"
       ]

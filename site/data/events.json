@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:01:30.784Z",
-  "lastSuccessAt": "2026-12-08T20:01:30.784Z",
+  "generatedAt": "2026-12-09T23:05:44.354Z",
+  "lastSuccessAt": "2026-12-09T23:05:44.354Z",
   "window": {
-    "start": "2026-12-04",
-    "end": "2026-12-24"
+    "start": "2026-12-05",
+    "end": "2026-12-25"
   },
   "source": {
     "url": "https://www.career.zju.edu.cn/",
@@ -40,7 +40,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-23T19:51:44.282Z",
-      "lastSeenAt": "2026-12-08T20:01:30.784Z",
+      "lastSeenAt": "2026-12-09T23:05:44.354Z",
       "changes": [
         "new"
       ]
@@ -69,7 +69,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-30T20:50:05.054Z",
-      "lastSeenAt": "2026-12-08T20:01:30.784Z",
+      "lastSeenAt": "2026-12-09T23:05:44.354Z",
       "changes": [
         "new",
         "venue"
@@ -104,7 +104,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-11-24T19:20:39.112Z",
-      "lastSeenAt": "2026-12-08T20:01:30.784Z",
+      "lastSeenAt": "2026-12-09T23:05:44.354Z",
       "changes": [
         "new",
         "venue"
@@ -139,7 +139,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-06T16:49:25.045Z",
-      "lastSeenAt": "2026-12-08T20:01:30.784Z",
+      "lastSeenAt": "2026-12-09T23:05:44.354Z",
       "changes": [
         "new"
       ]
@@ -168,7 +168,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-07T21:25:46.112Z",
-      "lastSeenAt": "2026-12-08T20:01:30.784Z",
+      "lastSeenAt": "2026-12-09T23:05:44.354Z",
       "changes": [
         "new"
       ]
@@ -197,7 +197,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-08T20:01:30.784Z",
-      "lastSeenAt": "2026-12-08T20:01:30.784Z",
+      "lastSeenAt": "2026-12-09T23:05:44.354Z",
       "changes": [
         "new"
       ]

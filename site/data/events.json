@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T14:40:59.411Z",
-  "lastSuccessAt": "2026-12-26T14:40:59.411Z",
+  "generatedAt": "2026-12-27T15:04:37.854Z",
+  "lastSuccessAt": "2026-12-27T15:04:37.854Z",
   "window": {
-    "start": "2026-12-21",
-    "end": "2027-01-10"
+    "start": "2026-12-22",
+    "end": "2027-01-11"
   },
   "source": {
     "url": "https://www.career.zju.edu.cn/",
     "label": "浙江大学就业信息网"
   },
   "sync": {
-    "status": "partial",
+    "status": "ok",
     "fetchedCount": 17,
-    "detailFailures": 1
+    "detailFailures": 0
   },
   "events": [
     {
@@ -40,7 +40,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-06T16:49:25.045Z",
-      "lastSeenAt": "2026-12-26T14:40:59.411Z",
+      "lastSeenAt": "2026-12-27T15:04:37.854Z",
       "changes": [
         "new"
       ]
@@ -69,7 +69,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-07T21:25:46.112Z",
-      "lastSeenAt": "2026-12-26T14:40:59.411Z",
+      "lastSeenAt": "2026-12-27T15:04:37.854Z",
       "changes": [
         "new"
       ]
@@ -78,7 +78,7 @@
       "id": "talk:kzxjh:c6aa50ba538635c382edbe6737dc79c2",
       "kind": "talk",
       "title": "康龙化成2027届合成岗位专场【空中宣讲会】",
-      "company": "康龙化成（北京）新药技术股份有限公司\n\n播放次数\n2人",
+      "company": "康龙化成（北京）新药技术股份有限公司\n\n播放次数\n3人",
       "startAt": "2026-12-23T17:00:00+08:00",
       "endAt": "2026-12-23T19:00:00+08:00",
       "date": "2026-12-23",
@@ -95,10 +95,10 @@
       "jobs": [],
       "participants": [],
       "description": "康龙化成2027届合成岗位专场【空中宣讲会】\n\n12月23日 (周三)17:00\n\n腾讯会议：141-128-351\n\n【请预约会议】：\n\n打开腾讯会议链接或扫码预约\n\nhttps://meeting.tencent.com/dm/eCXf56tSBUtI\n\n【招聘岗位】\n\n有机合成研究员（本硕博）\n\n【招聘专业】\n\n化学类，药学类，化工与制药类\n\n【工作地点】\n\n北京、宁波、西安、天津、青岛、重庆\n\n【空宣抢先看】\n\n全景解读康龙化成，学长学姐真情分享\n\n华为平板、图拉斯充电宝、康仔周边惊喜抽奖\n\n【康龙生活】\n\n行业内极具竞争力的薪资、五险一金、带薪年假、免费体检、福利餐补、免费班车、免费过渡住房等\n\n点击链接投递简历：https://app.mokahr.com/m/campus-recruitment/pharmaron/118502?locale=zh-CN\n\n欢迎加入合成岗位专属群\n\n企业简介\n\n康龙化成（股票代码：300759.SZ / 3759.HK）是国际领先的生命科学研发服务企业。自2003年成立以来，康龙化成一直致力于人才培养和设施建设，为包括小分子、大分子和细胞与基因治疗药物在内的多疗法药物研发打造了一个贯穿药物发现、临床前及临床开发全流程的研发生产服务体系。康龙化成在中国、美国、英国均开展运营，拥有29,000多名员工，向北美、欧洲、日本和中国的合作伙伴提供研发解决方案并与之保持良好的合作关系。（详情请访问公司网站：www.pharmaron.com）",
-      "detailStatus": "stale",
+      "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-18T14:41:20.871Z",
-      "lastSeenAt": "2026-12-26T14:40:59.411Z",
+      "lastSeenAt": "2026-12-27T15:04:37.854Z",
       "changes": [
         "new",
         "time",
@@ -134,7 +134,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-18T14:41:20.871Z",
-      "lastSeenAt": "2026-12-26T14:40:59.411Z",
+      "lastSeenAt": "2026-12-27T15:04:37.854Z",
       "changes": [
         "new",
         "time",
@@ -170,7 +170,7 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-08T20:01:30.784Z",
-      "lastSeenAt": "2026-12-26T14:40:59.411Z",
+      "lastSeenAt": "2026-12-27T15:04:37.854Z",
       "changes": [
         "new"
       ]

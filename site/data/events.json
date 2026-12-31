@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:14:07.051Z",
-  "lastSuccessAt": "2026-12-29T16:14:07.051Z",
+  "generatedAt": "2026-12-31T15:59:20.381Z",
+  "lastSuccessAt": "2026-12-31T15:59:20.381Z",
   "window": {
-    "start": "2026-12-25",
-    "end": "2027-01-14"
+    "start": "2026-12-26",
+    "end": "2027-01-15"
   },
   "source": {
     "url": "https://www.career.zju.edu.cn/",
@@ -12,7 +12,7 @@
   },
   "sync": {
     "status": "ok",
-    "fetchedCount": 18,
+    "fetchedCount": 19,
     "detailFailures": 0
   },
   "events": [
@@ -20,7 +20,7 @@
       "id": "talk:kzxjh:2628dd0f47467bda44104db7f114b3a6",
       "kind": "talk",
       "title": "康龙化成2027届临床协调员CRC岗位专场【空中宣讲会】",
-      "company": "康龙化成（北京）新药技术股份有限公司\n\n播放次数\n0人",
+      "company": "康龙化成（北京）新药技术股份有限公司\n\n播放次数\n2人",
       "startAt": "2026-12-30T15:00:00+08:00",
       "endAt": "2026-12-30T17:00:00+08:00",
       "date": "2026-12-30",
@@ -40,7 +40,36 @@
       "detailStatus": "ok",
       "availability": "listed",
       "firstSeenAt": "2026-12-28T18:34:05.695Z",
-      "lastSeenAt": "2026-12-29T16:14:07.051Z",
+      "lastSeenAt": "2026-12-31T15:59:20.381Z",
+      "changes": [
+        "new"
+      ]
+    },
+    {
+      "id": "talk:kzxjh:2b82a2bf17b5b4674aa69004e85ddfe0",
+      "kind": "talk",
+      "title": "华泰期货有限公司子公司——华泰长城国际贸易有限公司校招线上宣讲会·浙江大学专场【空中宣讲会】",
+      "company": "华泰长城国际贸易有限公司\n\n播放次数\n0人",
+      "startAt": "2027-01-08T15:30:00+08:00",
+      "endAt": "2027-01-08T16:30:00+08:00",
+      "date": "2027-01-08",
+      "venue": "线上活动",
+      "campus": "线上活动",
+      "building": "",
+      "sourceUrl": "https://www.career.zju.edu.cn/jyxt/sczp/kzxjh/ckKzXjhgwXq.zf?xjhbh=2b82a2bf17b5b4674aa69004e85ddfe0",
+      "companyInfo": {
+        "nature": "",
+        "scale": "",
+        "website": "",
+        "introduction": ""
+      },
+      "jobs": [],
+      "participants": [],
+      "description": "华泰期货有限公司子公司——华泰长城国际贸易有限公司校招线上宣讲会·浙江大学专场【空中宣讲会】\n\n1月8日 (周五)15:30\n\n腾讯会议：390-953-867\n\n【请预约会议】：\n\n打开腾讯会议链接或扫码预约\n\nhttps://meeting.tencent.com/dm/lkyAKVXJxZct\n\n【招聘岗位】\n\n大宗商品期现经理——合成胶、橡胶、工业硅方向\n\n【招聘对象】\n\n实习、全职：2027应届毕业生（本、硕）\n\n【招聘专业】\n\n高分子化学与物理、 材料科学与工程、化学工程与工艺、应用化学、石油加工 、有机化工、新能源相关等专业；\n\n【工作地点】\n\n杭州\n\n【福利待遇】\n\n行业内极具竞争力的薪资、六险二金、带薪年假、福利餐补等\n\n简历投递邮箱：（姓名+学校+方向）\n\n企业简介\n\n华泰长城国际贸易有限公司成立于2014年5月27日，公司注册资本1.5亿元人民币，公司经营范围涵盖：货物进出口、技术进出口、社会经济咨询服务、化工产品、橡胶制品、农副产品的销售以及危险化学品经营等。\n\n华泰长城国际贸易有限公司是华泰期货旗下风险管理子公司，由华泰证券有限公司全资控股。坚实的股东背景使得公司在国际、国内商业竞争中拥有更高的信誉和影响力。华泰证券对公司的管理和控制，也保证了公司经营的稳健性和战略的一致性，进一步提升了公司在国内外期货与期现结合领域的竞争力。",
+      "detailStatus": "ok",
+      "availability": "listed",
+      "firstSeenAt": "2026-12-31T15:59:20.381Z",
+      "lastSeenAt": "2026-12-31T15:59:20.381Z",
       "changes": [
         "new"
       ]
